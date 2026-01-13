@@ -1,0 +1,35 @@
+{
+  "name": "Weavy",
+  "background": {
+    "colors": ["#f6f8fb", "#e3e9f1", "#cfd8e3"],
+    "grid": {
+      "color": "#c7d0db",
+      "size": 36,
+      "opacity": 0.35
+    }
+  },
+  "card": {
+    "background": "#f2f4f7",
+    "border": "#c7d0db",
+    "shadow": "#0000001f",
+    "layout": "grid",
+    "tile_size": 260,
+    "gap": 4,
+    "width": 1040,
+    "fixed_tiles": true,
+    "boxed": false
+  },
+  "text": {
+    "title": "#111827",
+    "subtitle": "#374151",
+    "caption": "#4b5563",
+    "tier_label": "#111827"
+  },
+  "accents": ["#111827", "#6b7280", "#9ca3af", "#cbd5e1", "#94a3b8"],
+  "fonts": {
+    "title": "Arial",
+    "body": "Arial",
+    "caption": "Arial",
+    "tier": "Arial Black"
+  }
+}

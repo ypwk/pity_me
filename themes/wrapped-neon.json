@@ -1,0 +1,24 @@
+{
+  "name": "Wrapped Neon",
+  "background": {
+    "colors": ["#0b1026", "#1e293b", "#1d4ed8", "#22d3ee"]
+  },
+  "card": {
+    "background": "#0f172a",
+    "border": "#38bdf8",
+    "shadow": "#00000080"
+  },
+  "text": {
+    "title": "#ffffff",
+    "subtitle": "#e2e8f0",
+    "caption": "#fbbf24",
+    "tier_label": "#ffffff"
+  },
+  "accents": ["#22d3ee", "#f472b6", "#a78bfa", "#34d399", "#f59e0b", "#38bdf8"],
+  "fonts": {
+    "title": "Impact",
+    "body": "Arial",
+    "caption": "Arial",
+    "tier": "Arial Black"
+  }
+}

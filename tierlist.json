@@ -1,0 +1,61 @@
+{
+  "title": "pity me",
+  "banner_type": "character",
+  "theme_name": "weavy-67",
+  "tiers": [
+    {
+      "name": "S",
+      "display_label": "S",
+      "caption": "moon woman is guaranteed",
+      "items": [
+        "Columbina"
+      ]
+    },
+    {
+      "name": "A",
+      "display_label": null,
+      "caption": null,
+      "items": [
+        "Ifa",
+        "Mona",
+        "Yumemizuki Mizuki",
+        "Tighnari"
+      ]
+    },
+    {
+      "name": "B",
+      "display_label": null,
+      "caption": "67",
+      "items": [
+        "Dehya",
+        "Jean",
+        "Keqing",
+        "Qiqi"
+      ]
+    },
+    {
+      "name": "C",
+      "display_label": null,
+      "caption": "c like pee",
+      "items": [
+        "Sethos"
+      ]
+    },
+    {
+      "name": "Starglitter",
+      "display_label": null,
+      "caption": "shiny",
+      "items": [
+        "Fischl"
+      ]
+    },
+    {
+      "name": "diluc",
+      "display_label": null,
+      "caption": null,
+      "items": [
+        "Diluc"
+      ]
+    }
+  ]
+}
